@@ -15,3 +15,6 @@
 ![ゾロ](https://1.bp.blogspot.com/-rzRcgoXDqEg/YAOTCKoCpPI/AAAAAAABdOI/5Bl3_zhOxm07TUGzW8_83cXMOT9yy1VJwCNcBGAsYHQ/s400/onepiece02_zoro_bandana.png)
 
 <!-- コメントです！ -->
+
+## 診断結果
+[こちら](Results)
